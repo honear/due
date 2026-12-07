@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Due: Support</title>
+<style>
+  :root { color-scheme: light dark; --red: #dc241f; }
+  body { font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 0; background: Canvas; color: CanvasText; }
+  main { max-width: 680px; margin: 0 auto; padding: 48px 22px 80px; }
+  header { display: flex; align-items: center; gap: 12px; margin-bottom: 36px; }
+  .mark { width: 40px; height: 40px; border-radius: 10px; background: var(--red); display: grid; align-content: center; gap: 4px; padding-left: 9px; box-sizing: border-box; }
+  .mark i { display: block; height: 4px; border-radius: 2px; background: #fff; }
+  .mark i:nth-child(1) { width: 22px; } .mark i:nth-child(2) { width: 16px; opacity: .8; } .mark i:nth-child(3) { width: 11px; opacity: .6; }
+  header a { font-weight: 700; font-size: 20px; color: inherit; text-decoration: none; }
+  nav { margin-left: auto; font-size: 15px; } nav a { color: inherit; opacity: .7; margin-left: 16px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.02em; }
+  h2 { font-size: 20px; margin: 36px 0 8px; }
+  p, li { margin: 0 0 12px; } ul { padding-left: 22px; }
+  .meta { opacity: .6; font-size: 15px; margin-bottom: 28px; }
+  a { color: var(--red); }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid color-mix(in srgb, CanvasText 15%, transparent); font-size: 14px; opacity: .7; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div class="mark" aria-hidden="true"><i></i><i></i><i></i></div>
+  <a href="support.html">Due</a>
+  <nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+</header>
+<h1>Support</h1>
+<p class="meta">Due: London bus and train times, counted down.</p>
+
+<h2>Getting started</h2>
+<ul>
+  <li><strong>Add a pick.</strong> Tap +, search for a stop or station (or use “Stops and stations near me”), open it, and tap a route or line.</li>
+  <li><strong>Reorder or remove.</strong> Tap the pencil, then drag or delete. Buses that share a stop are grouped into one row; the pencil shows them separately.</li>
+  <li><strong>Add a widget.</strong> Touch and hold the Home Screen, tap Edit, then Add Widget, and choose Due. The order of your picks is the order in the widget.</li>
+  <li><strong>Check any stop.</strong> The Search tab shows live times for any stop or station without saving it.</li>
+</ul>
+
+<h2>Common questions</h2>
+<p><strong>The times look out of date.</strong> Pull down on the Picks list to refresh. Widgets are refreshed by iOS, which limits how often that can happen; they count down by themselves in between, and tapping the refresh arrow asks for a new update.</p>
+<p><strong>“TfL is limiting requests.”</strong> Transport for London limits how often one internet connection can ask for data. Wait a minute and try again. Adding a free key from <a href="https://api-portal.tfl.gov.uk/">api-portal.tfl.gov.uk</a> in Settings raises the limit.</p>
+<p><strong>“Near me” doesn't find anything.</strong> Check that Due is allowed to use your location in iOS Settings, under Privacy &amp; Security, then Location Services. It only finds stops in the area Transport for London covers.</p>
+<p><strong>A pick shows a warning sign.</strong> There is a delay, diversion, closure or notice affecting that route or stop. Tap the pick to read it.</p>
+<p><strong>National Rail trains show no times.</strong> Train departures need a free key from the <a href="https://raildata.org.uk/">Rail Data Marketplace</a>, added in Settings. Buses, Tube, DLR, Overground, Elizabeth line and trams work without one.</p>
+<p><strong>A time was wrong.</strong> Due shows the predictions published by Transport for London and National Rail Enquiries and cannot correct them. Predictions change as vehicles move, so always allow a margin.</p>
+
+<h2>Contact</h2>
+<p>For anything else, email <a href="mailto:hello@secondmarch.xyz">hello@secondmarch.xyz</a>. Please include your iPhone model and iOS version.</p>
+
+<p>See also the <a href="privacy.html">privacy policy</a>.</p>
+<footer>
+  <p>Powered by TfL Open Data. Contains OS data © Crown copyright and database rights 2016 and Geomni UK Map data © and database rights [2019]. Train information, where shown, is powered by National Rail Enquiries.</p>
+  <p>Due is an independent app. It is not produced, endorsed by or affiliated with Transport for London or National Rail Enquiries.</p>
+</footer>
+</main>
+</body>
+</html>
